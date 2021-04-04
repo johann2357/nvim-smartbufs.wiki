@@ -1,3 +1,1 @@
-Welcome to the nvim-smartbufs wiki!
-
-
+Welcome to the `nvim-smartbufs` wiki!
