@@ -10,7 +10,7 @@
 ![Go to prev and next buffer](screenshots/goto-next-prev.gif)
 
 ### Close N buffer
-![Close second buffer](screenshots/close-buffer.gif)
+![Close second buffer](screenshots/close-n.gif)
 
 ### Close current buffer
 ![Close current buffer](screenshots/close-buffer.gif)
